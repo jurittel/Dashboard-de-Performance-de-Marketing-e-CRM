@@ -1,6 +1,6 @@
-# Dashboard de Performance de Marketing e Leads
+# Dashboard de performance de marketing e leads
 
-## Sobre o Projeto
+## Sobre o projeto
 
 Este projeto consiste no desenvolvimento de um dashboard em Power BI para análise de campanhas de mídia paga e acompanhamento de leads provenientes de um CRM.
 
@@ -20,7 +20,7 @@ Os dados utilizados são fictícios e foram disponibilizados como parte de um de
 
 ---
 
-## Ferramentas Utilizadas
+## Ferramentas utilizadas
 
 - Power BI
 - Power Query
@@ -29,7 +29,7 @@ Os dados utilizados são fictícios e foram disponibilizados como parte de um de
 
 ---
 
-## Indicadores Analisados
+## Indicadores analisados
 
 - Investimento Total
 - Impressões
@@ -41,22 +41,22 @@ Os dados utilizados são fictícios e foram disponibilizados como parte de um de
 
 ---
 
-## Visualizações do Dashboard
+## Visualizações do dashboard
 
 ### KPIs
 
-- Investimento Total
+- Investimento total
 - Impressões
 - Cliques
 - CTR
 - CPC
 - Deals
-- Custo por Deal
+- Custo por deal
 
 ### Gráficos
 
 - Evolução do investimento e dos negócios ao longo do tempo
-- Distribuição de Deals por mídia paga
+- Distribuição de deals por mídia paga
 - Top 5 regiões por investimento
 - Deals por campanha
 
@@ -73,14 +73,12 @@ Os dados utilizados são fictícios e foram disponibilizados como parte de um de
 
 ## Dashboard
 
-### Visão Geral
-
 <img width="1126" height="663" alt="Captura de tela 2026-07-07 213510" src="https://github.com/user-attachments/assets/5289f9ab-2374-427e-9c8d-ce62dfb54f6a" />
 
 
 ---
 
-## Principais Aprendizados
+## Principais aprendizados
 
 Durante o desenvolvimento deste projeto foram aplicados conceitos de:
 
